@@ -8,4 +8,4 @@
 
 *******
 
-**Latest wiki version : `2.2.1`**
+**Latest wiki version : `2.2.2`**
