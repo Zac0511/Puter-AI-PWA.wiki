@@ -1,3 +1,3 @@
 **Puter AI PWA wiki**
 
-Latest wiki version : `2.2.2`
+Latest wiki version : `2.2.3`
